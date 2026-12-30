@@ -66,15 +66,19 @@
 
 AuthiChain provides verification infrastructure for the physical world, enabling authentic agentic economy solutions. Their platform offers QR-based product identity, digital signatures, and anchor hashes to verify claims, supporting digital product passports, battery passports, and compliance with upcoming regulations. The service includes documentation, pricing plans, and APIs for developers, manufacturers, and regulators to integrate verification into products and supply chains.
 
-**Areas:** Company · Verification · QR · DigitalProductPassport · SupplyChain
+**Areas:** Company · Verification · QR · Digital Product Passport · Supply Chain
 
 ## AuthiChain on APIs.io
 
 Everything profiled for AuthiChain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/authichain-com/](https://apis.io/providers/authichain-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (5)
 
-- [AuthiChain API](https://apis.io/apis/authichain-com/authichain-api/) — API for verification services as documented in the AuthiChain docs.
+- [AuthiChain Evidence API](https://apis.io/apis/authichain-com/authichain-com-evidence-api/) — The Evidence API from AuthiChain, for evidence.
+- [AuthiChain Free API](https://apis.io/apis/authichain-com/authichain-com-free-api/) — Free, unauthenticated pages.
+- [AuthiChain Receipt API](https://apis.io/apis/authichain-com/authichain-com-receipt-api/) — Paid x402 payment receipt.
+- [AuthiChain Verify API](https://apis.io/apis/authichain-com/authichain-com-verify-api/) — Paid seal verification (x402).
+- [AuthiChain X402 API](https://apis.io/apis/authichain-com/authichain-com-x402-api/) — The x402 API from AuthiChain, for x402.
 
 ### Published properties
 
@@ -84,7 +88,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Authichain Com Agentic Access](https://apis.io/agentic-access/authichain-com/authichain-com-agentic-access/)
+- [AuthiChain Agentic Access](https://apis.io/agentic-access/authichain-com/authichain-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CaseManifest](https://apis.io/schemas/authichain-com/authichain-com-case-manifest/)
+- [CaseManifestRequest](https://apis.io/schemas/authichain-com/authichain-com-case-manifest-request/)
+- [DriftObservation](https://apis.io/schemas/authichain-com/authichain-com-drift-observation/)
+- [DryRunResult](https://apis.io/schemas/authichain-com/authichain-com-dry-run-result/)
+- [VerifyResult](https://apis.io/schemas/authichain-com/authichain-com-verify-result/)
+- [WitnessUrlRequest](https://apis.io/schemas/authichain-com/authichain-com-witness-url-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Authichain Com Context](https://apis.io/jsonld/authichain-com/authichain-com-context/)
 
 #### Governance rules (1)
 
@@ -92,17 +113,20 @@ Spectral rulesets for the provider's contracts.
 
 - [AuthiChain API Rules](https://apis.io/rules/authichain-com/authichain-com-rules/)
 
-#### Security (1)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Authichain Com Domain Security](https://apis.io/security/authichain-com/authichain-com-domain-security/)
+- [AuthiChain Authentication](https://apis.io/security/authichain-com/authichain-com-authentication/)
+- [AuthiChain Domain Security](https://apis.io/security/authichain-com/authichain-com-domain-security/)
+- [AuthiChain Trust Center](https://apis.io/security/authichain-com/authichain-com-trust-center/)
+- [AuthiChain Vulnerability Disclosure](https://apis.io/security/authichain-com/authichain-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Authichain Com Plans Pricing](https://apis.io/plans/authichain-com/authichain-com-plans-pricing/)
+- [AuthiChain Plans Pricing](https://apis.io/plans/authichain-com/authichain-com-plans-pricing/)
 
 ## Where to find this API
 
@@ -112,28 +136,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://authichain.com/docs)
 - [Pricing](https://authichain.com/pricing)
 - [Blog](https://authichain.com/blog/eu-dpp-manufacturer)
+- [Compliance](https://authichain.com/trust)
 - [Terms of service](https://authichain.com/terms)
 - [Privacy policy](https://authichain.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 30.5** — thin · rubric 0.25.0 · scored 2026-11-02
+**Kin Score 25.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
+| Discoverability | 75.0 |
 | Contract quality | 0.0 |
-| Contract governance | 65.5 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 18.3 |
-| Access clarity | 60.0 |
+| Access clarity | 63.8 |
 
-**Agent readiness 19.3** — agent-aware
+**Agent readiness 16.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
@@ -144,7 +169,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | deployed |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -153,8 +178,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/authichain-com/](https://apis.io/providers/authichain-com/).
 
